@@ -15,8 +15,8 @@ MonoBehaviour:
   displayName: Poison Tower
   prefab: {fileID: 9215399825038353361, guid: 3f5f8d9f99bc7b94c83087d4c089d07e, type: 3}
   projectilePrefab: {fileID: 2092777232227346601, guid: 9aafb6cfde87f0341b3152d4145e07ca, type: 3}
-  cost: 50
-  sellValue: 25
+  cost: 30
+  sellValue: 15
   range: 3
   fireRate: 1
   damage: 0
@@ -26,7 +26,7 @@ MonoBehaviour:
   slowMultiplier: 0
   slowDuration: 0
   poisonDamagePerTick: 1
-  poisonDuration: 4
+  poisonDuration: 10
   poisonTickRate: 1
   splashRadius: 0
   splashDamage: 0
