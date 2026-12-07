@@ -32,17 +32,17 @@ MonoBehaviour:
   splashDamage: 0
   splashImpactPrefab: {fileID: 827713800285731280, guid: c339da8396c4b5c49b767d055b6d8b98, type: 3}
   stunDuration: 0
-  burnDamagePerTick: 1
-  burnDuration: 2
-  burnTickRate: 0.5
+  burnDamagePerTick: 0
+  burnDuration: 0
+  burnTickRate: 0
   resourceGain: 0
   resourceInterval: 0
   upgradeLevels:
   - levelName: Level 1
-    upgradeCost: 100
-    damageBonus: 0
-    rangeBonus: 0.3
-    fireRateBonus: 0.3
+    upgradeCost: 135
+    damageBonus: 13
+    rangeBonus: 0
+    fireRateBonus: 0
     splashDamageBonus: 0
     splashRadiusBonus: 0
     slowMultiplierBonus: 0
@@ -57,10 +57,10 @@ MonoBehaviour:
     resourceGainBonus: 0
     resourceIntervalMultiplier: 0
   - levelName: Level 2
-    upgradeCost: 100
-    damageBonus: 0
-    rangeBonus: 0.3
-    fireRateBonus: 0.3
+    upgradeCost: 304
+    damageBonus: 28
+    rangeBonus: 0
+    fireRateBonus: 0
     splashDamageBonus: 0
     splashRadiusBonus: 0
     slowMultiplierBonus: 0
@@ -75,10 +75,10 @@ MonoBehaviour:
     resourceGainBonus: 0
     resourceIntervalMultiplier: 0
   - levelName: Level 3
-    upgradeCost: 100
-    damageBonus: 0
-    rangeBonus: 0.3
-    fireRateBonus: 0.3
+    upgradeCost: 683
+    damageBonus: 63
+    rangeBonus: 0
+    fireRateBonus: 0
     splashDamageBonus: 0
     splashRadiusBonus: 0
     slowMultiplierBonus: 0
@@ -93,10 +93,10 @@ MonoBehaviour:
     resourceGainBonus: 0
     resourceIntervalMultiplier: 0
   - levelName: Level 4
-    upgradeCost: 100
-    damageBonus: 0
-    rangeBonus: 0.3
-    fireRateBonus: 0.3
+    upgradeCost: 1538
+    damageBonus: 151
+    rangeBonus: 0
+    fireRateBonus: 0
     splashDamageBonus: 0
     splashRadiusBonus: 0
     slowMultiplierBonus: 0
@@ -111,10 +111,10 @@ MonoBehaviour:
     resourceGainBonus: 0
     resourceIntervalMultiplier: 0
   - levelName: Level 5
-    upgradeCost: 100
-    damageBonus: 0
-    rangeBonus: 0.3
-    fireRateBonus: 0.3
+    upgradeCost: 3460
+    damageBonus: 321
+    rangeBonus: 0
+    fireRateBonus: 0
     splashDamageBonus: 0
     splashRadiusBonus: 0
     slowMultiplierBonus: 0
