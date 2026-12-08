@@ -31,7 +31,7 @@ MonoBehaviour:
   splashRadius: 0
   splashDamage: 0
   splashImpactPrefab: {fileID: 827713800285731280, guid: c339da8396c4b5c49b767d055b6d8b98, type: 3}
-  stunDuration: 1
+  stunDuration: 0.25
   burnDamagePerTick: 0
   burnDuration: 0
   burnTickRate: 0
@@ -39,90 +39,90 @@ MonoBehaviour:
   resourceInterval: 0
   upgradeLevels:
   - levelName: Level 1
-    upgradeCost: 100
+    upgradeCost: 158
     damageBonus: 0
-    rangeBonus: 1
-    fireRateBonus: 1
+    rangeBonus: 0
+    fireRateBonus: 0
     splashDamageBonus: 0
     splashRadiusBonus: 0
     slowMultiplierBonus: 0
     slowDurationBonus: 0
     poisonDamagePerTickBonus: 0
     poisonDurationBonus: 0
-    poisonTickRateMultiplier: 1
-    stunDurationBonus: 1
+    poisonTickRateMultiplier: 0
+    stunDurationBonus: 0.25
     burnDamagePerTickBonus: 0
     burnDurationBonus: 0
     burnTickRateMultiplier: 0
     resourceGainBonus: 0
     resourceIntervalMultiplier: 0
   - levelName: Level 2
-    upgradeCost: 100
+    upgradeCost: 354
     damageBonus: 0
-    rangeBonus: 1
-    fireRateBonus: 1
+    rangeBonus: 0
+    fireRateBonus: 0
     splashDamageBonus: 0
     splashRadiusBonus: 0
     slowMultiplierBonus: 0
     slowDurationBonus: 0
     poisonDamagePerTickBonus: 0
     poisonDurationBonus: 0
-    poisonTickRateMultiplier: 1
-    stunDurationBonus: 1
+    poisonTickRateMultiplier: 0
+    stunDurationBonus: 0.25
     burnDamagePerTickBonus: 0
     burnDurationBonus: 0
     burnTickRateMultiplier: 0
     resourceGainBonus: 0
     resourceIntervalMultiplier: 0
   - levelName: Level 3
-    upgradeCost: 100
+    upgradeCost: 797
     damageBonus: 0
-    rangeBonus: 1
-    fireRateBonus: 1
+    rangeBonus: 0
+    fireRateBonus: 0
     splashDamageBonus: 0
     splashRadiusBonus: 0
     slowMultiplierBonus: 0
     slowDurationBonus: 0
     poisonDamagePerTickBonus: 0
     poisonDurationBonus: 0
-    poisonTickRateMultiplier: 1
-    stunDurationBonus: 1
+    poisonTickRateMultiplier: 0
+    stunDurationBonus: 0.25
     burnDamagePerTickBonus: 0
     burnDurationBonus: 0
     burnTickRateMultiplier: 0
     resourceGainBonus: 0
     resourceIntervalMultiplier: 0
   - levelName: Level 4
-    upgradeCost: 100
+    upgradeCost: 1192
     damageBonus: 0
-    rangeBonus: 1
-    fireRateBonus: 1
+    rangeBonus: 0
+    fireRateBonus: 0
     splashDamageBonus: 0
     splashRadiusBonus: 0
     slowMultiplierBonus: 0
     slowDurationBonus: 0
     poisonDamagePerTickBonus: 0
     poisonDurationBonus: 0
-    poisonTickRateMultiplier: 1
-    stunDurationBonus: 1
+    poisonTickRateMultiplier: 0
+    stunDurationBonus: 0.25
     burnDamagePerTickBonus: 0
     burnDurationBonus: 0
     burnTickRateMultiplier: 0
     resourceGainBonus: 0
     resourceIntervalMultiplier: 0
   - levelName: Level 5
-    upgradeCost: 100
+    upgradeCost: 2691
     damageBonus: 0
-    rangeBonus: 1
-    fireRateBonus: 1
+    rangeBonus: 0
+    fireRateBonus: 0
     splashDamageBonus: 0
     splashRadiusBonus: 0
     slowMultiplierBonus: 0
     slowDurationBonus: 0
     poisonDamagePerTickBonus: 0
     poisonDurationBonus: 0
-    poisonTickRateMultiplier: 1
-    stunDurationBonus: 1
+    poisonTickRateMultiplier: 0
+    stunDurationBonus: 0.25
     burnDamagePerTickBonus: 0
     burnDurationBonus: 0
     burnTickRateMultiplier: 0

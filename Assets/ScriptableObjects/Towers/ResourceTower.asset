@@ -39,7 +39,7 @@ MonoBehaviour:
   resourceInterval: 5
   upgradeLevels:
   - levelName: Level 1
-    upgradeCost: 100
+    upgradeCost: 56
     damageBonus: 0
     rangeBonus: 0
     fireRateBonus: 0
@@ -49,15 +49,15 @@ MonoBehaviour:
     slowDurationBonus: 0
     poisonDamagePerTickBonus: 0
     poisonDurationBonus: 0
-    poisonTickRateMultiplier: 1
+    poisonTickRateMultiplier: 0
     stunDurationBonus: 0
     burnDamagePerTickBonus: 0
     burnDurationBonus: 0
     burnTickRateMultiplier: 0
-    resourceGainBonus: 5
-    resourceIntervalMultiplier: -1
+    resourceGainBonus: 3
+    resourceIntervalMultiplier: 0
   - levelName: Level 2
-    upgradeCost: 100
+    upgradeCost: 127
     damageBonus: 0
     rangeBonus: 0
     fireRateBonus: 0
@@ -67,15 +67,15 @@ MonoBehaviour:
     slowDurationBonus: 0
     poisonDamagePerTickBonus: 0
     poisonDurationBonus: 0
-    poisonTickRateMultiplier: 1
+    poisonTickRateMultiplier: 0
     stunDurationBonus: 0
     burnDamagePerTickBonus: 0
     burnDurationBonus: 0
     burnTickRateMultiplier: 0
     resourceGainBonus: 5
-    resourceIntervalMultiplier: -1
+    resourceIntervalMultiplier: 0
   - levelName: Level 3
-    upgradeCost: 100
+    upgradeCost: 285
     damageBonus: 0
     rangeBonus: 0
     fireRateBonus: 0
@@ -85,15 +85,15 @@ MonoBehaviour:
     slowDurationBonus: 0
     poisonDamagePerTickBonus: 0
     poisonDurationBonus: 0
-    poisonTickRateMultiplier: 1
+    poisonTickRateMultiplier: 0
     stunDurationBonus: 0
     burnDamagePerTickBonus: 0
     burnDurationBonus: 0
     burnTickRateMultiplier: 0
-    resourceGainBonus: 5
-    resourceIntervalMultiplier: -1
+    resourceGainBonus: 13
+    resourceIntervalMultiplier: 0
   - levelName: Level 4
-    upgradeCost: 100
+    upgradeCost: 427
     damageBonus: 0
     rangeBonus: 0
     fireRateBonus: 0
@@ -103,15 +103,15 @@ MonoBehaviour:
     slowDurationBonus: 0
     poisonDamagePerTickBonus: 0
     poisonDurationBonus: 0
-    poisonTickRateMultiplier: 1
+    poisonTickRateMultiplier: 0
     stunDurationBonus: 0
     burnDamagePerTickBonus: 0
     burnDurationBonus: 0
     burnTickRateMultiplier: 0
-    resourceGainBonus: 5
-    resourceIntervalMultiplier: -1
+    resourceGainBonus: 11
+    resourceIntervalMultiplier: 0
   - levelName: Level 5
-    upgradeCost: 100
+    upgradeCost: 961
     damageBonus: 0
     rangeBonus: 0
     fireRateBonus: 0
@@ -121,10 +121,10 @@ MonoBehaviour:
     slowDurationBonus: 0
     poisonDamagePerTickBonus: 0
     poisonDurationBonus: 0
-    poisonTickRateMultiplier: 1
+    poisonTickRateMultiplier: 0
     stunDurationBonus: 0
     burnDamagePerTickBonus: 0
     burnDurationBonus: 0
     burnTickRateMultiplier: 0
-    resourceGainBonus: 5
-    resourceIntervalMultiplier: -1
+    resourceGainBonus: 77
+    resourceIntervalMultiplier: 0

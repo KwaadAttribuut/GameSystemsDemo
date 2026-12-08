@@ -188,7 +188,7 @@ GameObject:
   - component: {fileID: 961182692300191745}
   - component: {fileID: 8567330500238949058}
   m_Layer: 0
-  m_Name: BurnTowerPrefab
+  m_Name: SniperTowerPrefab
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
