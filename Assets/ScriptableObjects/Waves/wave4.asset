@@ -13,23 +13,23 @@ MonoBehaviour:
   m_Name: wave4
   m_EditorClassIdentifier: Assembly-CSharp::WaveData
   spawns:
-  - enemy: {fileID: 11400000, guid: a25d5de58a205c14b9707f75ce37843b, type: 2}
+  - enemy: {fileID: 11400000, guid: 700f48624772d5147b38b86e4197b819, type: 2}
     delayAfterSpawn: 0.5
-  - enemy: {fileID: 11400000, guid: a25d5de58a205c14b9707f75ce37843b, type: 2}
+  - enemy: {fileID: 11400000, guid: ddff08d86d4a23a47b8791d4362e2ec5, type: 2}
     delayAfterSpawn: 0.5
-  - enemy: {fileID: 11400000, guid: a25d5de58a205c14b9707f75ce37843b, type: 2}
+  - enemy: {fileID: 11400000, guid: ddff08d86d4a23a47b8791d4362e2ec5, type: 2}
     delayAfterSpawn: 0.5
-  - enemy: {fileID: 11400000, guid: 6801b598878ba304e9a46ecc8bf374f0, type: 2}
+  - enemy: {fileID: 11400000, guid: ddff08d86d4a23a47b8791d4362e2ec5, type: 2}
     delayAfterSpawn: 0.5
-  - enemy: {fileID: 11400000, guid: 6801b598878ba304e9a46ecc8bf374f0, type: 2}
+  - enemy: {fileID: 11400000, guid: 700f48624772d5147b38b86e4197b819, type: 2}
     delayAfterSpawn: 3
-  - enemy: {fileID: 11400000, guid: a25d5de58a205c14b9707f75ce37843b, type: 2}
+  - enemy: {fileID: 11400000, guid: 700f48624772d5147b38b86e4197b819, type: 2}
     delayAfterSpawn: 0.5
-  - enemy: {fileID: 11400000, guid: a25d5de58a205c14b9707f75ce37843b, type: 2}
+  - enemy: {fileID: 11400000, guid: 700f48624772d5147b38b86e4197b819, type: 2}
     delayAfterSpawn: 0.5
-  - enemy: {fileID: 11400000, guid: a25d5de58a205c14b9707f75ce37843b, type: 2}
+  - enemy: {fileID: 11400000, guid: ddff08d86d4a23a47b8791d4362e2ec5, type: 2}
     delayAfterSpawn: 0.5
-  - enemy: {fileID: 11400000, guid: 6801b598878ba304e9a46ecc8bf374f0, type: 2}
+  - enemy: {fileID: 11400000, guid: ddff08d86d4a23a47b8791d4362e2ec5, type: 2}
     delayAfterSpawn: 0.5
-  - enemy: {fileID: 11400000, guid: 6801b598878ba304e9a46ecc8bf374f0, type: 2}
+  - enemy: {fileID: 11400000, guid: ddff08d86d4a23a47b8791d4362e2ec5, type: 2}
     delayAfterSpawn: 0.5

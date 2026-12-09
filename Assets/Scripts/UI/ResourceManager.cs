@@ -6,7 +6,7 @@ public class ResourceManager : MonoBehaviour
     public static ResourceManager Instance { get; private set; }
 
     [Header("Resources")]
-    [SerializeField] int startingResources = 100;
+    [SerializeField] int startingResources = 25;
 
     [Header("UI")]
     [SerializeField] TextMeshProUGUI resourcesText;

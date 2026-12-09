@@ -10,11 +10,11 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9ee5c67b0827d3842bc447ac3b82966f, type: 3}
-  m_Name: Enemy2
+  m_Name: Enemy4 4
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
-  displayName: Enemy2
-  prefab: {fileID: 4713701041789463997, guid: 67b76375589d1444c98a4a008cc07505, type: 3}
-  maxHealth: 10
-  moveSpeed: 5
-  reward: 12
-  livesDamage: 2
+  displayName: Enemy4
+  prefab: {fileID: 4713701041789463997, guid: dfdef981e47874340aeb15070793a60a, type: 3}
+  maxHealth: 17
+  moveSpeed: 20
+  reward: 68
+  livesDamage: 1

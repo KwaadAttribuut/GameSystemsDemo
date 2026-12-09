@@ -3,6 +3,7 @@ using UnityEngine;
 public class WaveAnalyticsManager : MonoBehaviour
 {
     public static WaveAnalyticsManager Instance { get; private set; }
+    public static int CWN ;
 
     [Header("Wave")]
     public int currentWaveNumber;
@@ -25,6 +26,7 @@ public class WaveAnalyticsManager : MonoBehaviour
     public void StartWave(int waveNumber)
     {
         currentWaveNumber = waveNumber;
+        currentWaveNumber = CWN;
         ResetStats();
         HideUI();
     }

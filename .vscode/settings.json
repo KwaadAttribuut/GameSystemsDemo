@@ -67,6 +67,6 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "GameSystemDemo.slnx",
+    "dotnet.defaultSolution": "GameSystemsDemo.slnx",
     "dotnet.enableWorkspaceBasedDevelopment": false
 }
