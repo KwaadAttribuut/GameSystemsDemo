@@ -49,7 +49,7 @@ MonoBehaviour:
     slowDurationBonus: 0
     poisonDamagePerTickBonus: 1
     poisonDurationBonus: 0
-    poisonTickRateMultiplier: 0
+    poisonTickRateMultiplier: 1
     stunDurationBonus: 0
     burnDamagePerTickBonus: 0
     burnDurationBonus: 0
@@ -67,7 +67,7 @@ MonoBehaviour:
     slowDurationBonus: 0
     poisonDamagePerTickBonus: 3
     poisonDurationBonus: 0
-    poisonTickRateMultiplier: 0
+    poisonTickRateMultiplier: 1
     stunDurationBonus: 0
     burnDamagePerTickBonus: 0
     burnDurationBonus: 0
@@ -85,7 +85,7 @@ MonoBehaviour:
     slowDurationBonus: 0
     poisonDamagePerTickBonus: 6
     poisonDurationBonus: 0
-    poisonTickRateMultiplier: 0
+    poisonTickRateMultiplier: 1
     stunDurationBonus: 0
     burnDamagePerTickBonus: 0
     burnDurationBonus: 0
@@ -103,7 +103,7 @@ MonoBehaviour:
     slowDurationBonus: 0
     poisonDamagePerTickBonus: 15
     poisonDurationBonus: 0
-    poisonTickRateMultiplier: 0
+    poisonTickRateMultiplier: 1
     stunDurationBonus: 0
     burnDamagePerTickBonus: 0
     burnDurationBonus: 0
@@ -121,7 +121,7 @@ MonoBehaviour:
     slowDurationBonus: 0
     poisonDamagePerTickBonus: 32
     poisonDurationBonus: 0
-    poisonTickRateMultiplier: 0
+    poisonTickRateMultiplier: 1
     stunDurationBonus: 0
     burnDamagePerTickBonus: 0
     burnDurationBonus: 0

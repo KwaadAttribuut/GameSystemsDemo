@@ -55,7 +55,7 @@ MonoBehaviour:
     burnDurationBonus: 0
     burnTickRateMultiplier: 0
     resourceGainBonus: 3
-    resourceIntervalMultiplier: 0
+    resourceIntervalMultiplier: 1
   - levelName: Level 2
     upgradeCost: 127
     damageBonus: 0
@@ -73,7 +73,7 @@ MonoBehaviour:
     burnDurationBonus: 0
     burnTickRateMultiplier: 0
     resourceGainBonus: 5
-    resourceIntervalMultiplier: 0
+    resourceIntervalMultiplier: 5
   - levelName: Level 3
     upgradeCost: 285
     damageBonus: 0
@@ -91,7 +91,7 @@ MonoBehaviour:
     burnDurationBonus: 0
     burnTickRateMultiplier: 0
     resourceGainBonus: 13
-    resourceIntervalMultiplier: 0
+    resourceIntervalMultiplier: 5
   - levelName: Level 4
     upgradeCost: 427
     damageBonus: 0
@@ -109,7 +109,7 @@ MonoBehaviour:
     burnDurationBonus: 0
     burnTickRateMultiplier: 0
     resourceGainBonus: 11
-    resourceIntervalMultiplier: 0
+    resourceIntervalMultiplier: 5
   - levelName: Level 5
     upgradeCost: 961
     damageBonus: 0
@@ -127,4 +127,4 @@ MonoBehaviour:
     burnDurationBonus: 0
     burnTickRateMultiplier: 0
     resourceGainBonus: 77
-    resourceIntervalMultiplier: 0
+    resourceIntervalMultiplier: 5

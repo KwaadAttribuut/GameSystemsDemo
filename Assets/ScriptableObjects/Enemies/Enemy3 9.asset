@@ -16,5 +16,5 @@ MonoBehaviour:
   prefab: {fileID: 4713701041789463997, guid: 207f32f110265ac4e9f483367b2eedbf, type: 3}
   maxHealth: 769
   moveSpeed: 2
-  reward: 308
+  reward: 615
   livesDamage: 3
