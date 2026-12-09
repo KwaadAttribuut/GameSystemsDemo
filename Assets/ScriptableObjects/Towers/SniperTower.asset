@@ -22,7 +22,7 @@ MonoBehaviour:
   damage: 10
   projectileSpeed: 10
   targetMode: 0
-  effectType: 5
+  effectType: 0
   slowMultiplier: 0
   slowDuration: 0
   poisonDamagePerTick: 0
